@@ -5,5 +5,6 @@ The Star Map is used to create Hyperpaks to travel the galaxy.
 
 Hyperpaks are made following the recipe in Getting Started. Each Planet has a block linking to it (also what the portal is made from) which lets you craft it.
 
-**Tatooine**
-1 Sandstone (Regular)
+* Tatooine - 1 Sandstone (Regular)
+* Hoth - 1 Snow
+* Lehon - 1 Cut Sandstone
