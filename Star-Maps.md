@@ -8,3 +8,5 @@ Hyperpaks are made following the recipe in Getting Started. Each Planet has a bl
 * Tatooine - 1 Sandstone (Regular)
 * Hoth - 1 Snow
 * Lehon - 1 Cut Sandstone
+* Taris - 1 Mossy Cobblestone
+* Ryloth - 1 Red Sandstone (Regular)
