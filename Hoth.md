@@ -11,7 +11,7 @@
 * **Dormant Volcano** - A dormant volcano with frozen magma (Found in Glacial Fissure)
 * **Crevasse** - A large crack in the ground, Lichen and Lumni can be found inside. (Found in all biomes)
 * **White Maw Base** -  The Base of the White Maw Pirate Gang. (Found in all biomes)
-* **Sandcrawlers** - A Ice Tower defended by the Hailstorm Brotherhood and it's leader. (Found in Glacial Fissure)
+* **Chilling Death Spire** - A Ice Tower defended by the Hailstorm Brotherhood and it's leader. (Found in Glacial Fissure)
 
 
 **Mobs**
