@@ -10,3 +10,5 @@ Hyperpaks are made following the recipe in Getting Started. Each Planet has a bl
 * Lehon - 1 Cut Sandstone
 * Taris - 1 Mossy Cobblestone
 * Ryloth - 1 Red Sandstone (Regular)
+* Mustafar - 1 Netherrack
+* Ord Cestus - 1 Stone
