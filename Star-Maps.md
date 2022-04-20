@@ -17,10 +17,12 @@ Hyperpaks are made following the recipe in Getting Started. Each Planet has a bl
 
 # Star Map Tier 2
 
-An updated version requiring resources from Tier 1 Planets. In addition to the previous recipe format, it also requires 1 doonium. 
+An updated version requiring resources from Tier 1 Planets (Tatooine, Hoth, Mustafar, Ord Cestus, Rattatak) . In addition to the previous recipe format, it also requires 1 doonium. 
+
+
 ![image](https://user-images.githubusercontent.com/93225816/164269964-a31f348f-37b1-4a6e-94a7-154b55fb02bb.png)
 
 
-* Naboo - 1 Cestus Green
+* Naboo - 1 Cestus Green Terracotta
 * Kamino - 1 Prismarine
 * Boz Pity - 1 Dirt 
