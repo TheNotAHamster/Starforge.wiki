@@ -26,3 +26,5 @@ An updated version requiring resources from Tier 1 Planets (Tatooine, Hoth, Must
 * Naboo - 1 Cestus Green Terracotta
 * Kamino - 1 Prismarine
 * Boz Pity - 1 Dirt 
+* Xagobah - 1 Red Mushroom Block
+* Dathomir - 1 Soul Sand
