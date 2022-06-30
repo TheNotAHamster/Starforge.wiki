@@ -28,3 +28,7 @@ An updated version requiring resources from Tier 1 Planets (Tatooine, Hoth, Must
 * Boz Pity - 1 Dirt 
 * Xagobah - 1 Red Mushroom Block
 * Dathomir - 1 Soul Sand
+* Rhen Var - 1 Block of Quartz
+* Anaxes - 1 Cobblestone
+* Aargonar III - 1 Chiseled Sandstone
+* Ruusan - 1 Stone Brick
