@@ -12,12 +12,12 @@
 
 **Blocks**
 * Cloning Vat - An uncraftable block found rarely on Kamino. Using a raw item from a mob and an elixir, you can get that mob:
-Pork - Pig
-Steak - Cow
-Red Mushroom - Mooshroom
-Emerald - Villager
-Chicken - Chicken
-Mutton - Sheep
+1. Pork - Pig
+1. Steak - Cow
+1. Red Mushroom - Mooshroom
+1. Emerald - Villager
+1. Chicken - Chicken
+1. Mutton - Sheep
 
 **Items**
 * Jango’s Westar Pistols - A very efficient gun with rapid fire.
