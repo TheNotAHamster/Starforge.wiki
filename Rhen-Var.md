@@ -10,10 +10,10 @@
 * Ice Spike - Large juts of ice from the land. 
 
 **Mobs**
-B1 Battle Droid (+Commander/Security) - Hostile Mobs, drop their guns. 
-Phase I Clone Trooper (+CO/CPT/LT/SGT) - Neutral Mobs, drop their guns.
-Droideka - Hostile Mobs, immune to blasters. Found in the Tomb. 
-Magnaguard - Hostile Mobs, can stun enemies, can drop their Electrostaff. Found in the Tomb. 
+* B1 Battle Droid (+Commander/Security) - Hostile Mobs, drop their guns. 
+* Phase I Clone Trooper (+CO/CPT/LT/SGT) - Neutral Mobs, drop their guns.
+* Droideka - Hostile Mobs, immune to blasters. Found in the Tomb. 
+* Magnaguard - Hostile Mobs, can stun enemies, can drop their Electrostaff. Found in the Tomb. 
 
 **Blocks**
 * Rhen Var Bricks (Slab,Stair) - Decorative Blocks. Can't be crafted.
